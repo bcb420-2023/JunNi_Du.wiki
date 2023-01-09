@@ -1,13 +1,13 @@
 Welcome to the JunNi_Du wiki!
 
-## About Me
+# About Me
 **Jun Ni (Jenny) Du** <br />
 4<sup>th</sup> year Binformatics Specialist & Computer Science Major student <br />
 Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
 
-## Journal
+# Journal
 
-## insights!
+# insights!
 
 
 <br />
