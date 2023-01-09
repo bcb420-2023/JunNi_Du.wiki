@@ -1,5 +1,14 @@
 Welcome to the JunNi_Du wiki!
 
-**About Me**
-4<sup>th</sup> year BCB Specialist & CS Major student.
+## About Me
+**Jun Ni (Jenny) Du** <br />
+4<sup>th</sup> year Binformatics Specialist & Computer Science Major student <br />
 Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
+
+## Journal
+
+## insights!
+
+
+<br />
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
