@@ -30,7 +30,7 @@
 3. Explored around RStudio and confirmed that files are correctly saved on the local machine after exiting Docker.  
 
 ### Issue (Resolved)  
-I initially installed the latest version of Docker (4.15.0) onto my Windows 10 Home machine. After downloading the image, Docker froze with 100% memory usage. The issue was resolved after downgrading Docker to 4.4.2.  
+I initially installed the latest version of Docker (4.15.0) onto my Windows 10 Home machine. After downloading the image, Docker froze with 100% memory usage. The issue was resolved after downgrading Docker to version 4.4.2.  
 
 
 # Result
