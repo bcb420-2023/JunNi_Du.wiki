@@ -21,7 +21,7 @@
 ## Docker Installation & Set up
 1. Installed [Docker Desktop](https://www.docker.com/products/docker-desktop/).  
 2. Created container from `risserlin/bcb420-base-image`.  
-   - In Windows Power Shell, navigated to the target directory, then run:  
+   - In Windows Power Shell, navigate to the target directory, then run:  
 `docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023`
    - After the download finishes, the bcb420 image should show up in Docker Desktop.  
    - To access RStudio using Docker, open up a browser and type `localhost:8787` into the URL bar.  
