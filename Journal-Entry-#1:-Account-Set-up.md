@@ -31,7 +31,7 @@
 
 ### Issue (Resolved)  
 I initially installed the latest version of Docker (4.15.0) onto my Windows 10 Home machine. After downloading the image, Docker froze with 100% memory usage. The issue was resolved after downgrading Docker to 4.4.2.  
-<br/>
+
 
 # Result
 - Set up course repo and student wiki. 
@@ -45,4 +45,5 @@ I initially installed the latest version of Docker (4.15.0) onto my Windows 10 H
 # Reference
 - Github (2023). Basic writing and formatting syntax. [https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)  
 - Steipe, B., & Isserlin, R. (2022). Docker. [https://bcb420-2023.github.io/R_basics/index.html#docker](https://bcb420-2023.github.io/R_basics/index.html#docker)  
-- Steipe, B., & Isserlin, R. (2019). Your Course Journal. [https://bcb420-2023.github.io/General_course_prep/journal.html](https://bcb420-2023.github.io/General_course_prep/journal.html)  
+- Steipe, B., & Isserlin, R. (2019). Your Course Journal. [https://bcb420-2023.github.io/General_course_prep/journal.html](https://bcb420-2023.github.io/General_course_prep/journal.html) 
+ 
