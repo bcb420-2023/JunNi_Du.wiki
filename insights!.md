@@ -1,0 +1,1 @@
+This page contains thoughts and reflections on the course materials.
