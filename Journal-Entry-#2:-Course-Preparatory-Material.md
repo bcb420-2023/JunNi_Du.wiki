@@ -149,7 +149,7 @@ Save the above code as a bookmark, and when you encounter a journal that require
 - worked through the general course prep, R basics, and Bioinformatics basics material.
 
 # Conclusion
-- most content overlaps with MGY441, but some areas needed to be refreshed.
+- most content overlaps with MGY441, but some areas needed to be refreshed.  
 **Next Step:** Do the mock quiz next Tuesday.
 
 
