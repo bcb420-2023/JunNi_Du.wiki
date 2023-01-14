@@ -9,6 +9,8 @@
 
 
 # Procedure
+Note: not all topics are recorded in this journal since there is an overlap with what was taught in MGY441.
+
 ## General Course Prep
 - worked through the materials on setting up a course journal and how to record a journal entry.
 
@@ -105,8 +107,27 @@ Functions and Conditionals
 - end code with an `# [END]` comment
 
 ## Bioinformatics Basics
+### Abstractions for Bioinformatics
+Abstractions: concepts that map to biological entities and can be represented in a computer.
+- the abstraction is not the biology but it must be able to be mapped back to biological entities.
+- to structure an abstraction:
+  1. define labels
+      - numerically controlled vocabulary: e.g. atomic number is the number of protons.
+      - synonym-constrained vocabulary: if there’re too many synonyms, we need to map them to the canonical label.
+  2. structure relationships
+- ontology: a set of terms + a set of relationships between them
 
-
+### Storing Data
+- complex data can be stored in data frames and lists in R, or in a database using MySQL.
+- reasons for using MySQL (or other database systems):
+  1. Scalability: optimized to work with large datasets.
+  2. Concurrency: when several users need to access the data at the same time.
+  3. ACID compliance. [ACID](https://en.wikipedia.org/wiki/ACID) 
+      - Atomicity: Each transaction is handled "indivisibly": it either succeeds fully, with all requested elements or not at all. 
+      - Consistency: Database will always be in a valid state (data validation).
+      - Isolation: Concurrent transactions should behave the same as if executed serially.
+      - Durability: A committed transaction remains permanently committed, even in the event that the database crashes or later errors occur.
+- most concepts regarding data models are similar to what was taught in CSC343.
 
 # Result
 
