@@ -27,7 +27,82 @@
 - R and RStudio are already installed.
 - Docker was installed & configured in [Account Set up](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%231:-Account-Set-up).
 
-### Task 5
+
+### R Packages
+- explored functions such as `library()`, `search()`, `ls("package:[package name]")` that helps in exploring an R package.
+#### Task 5
+```
+> seqinr::words(3, c("A", "G", "C", "U"))
+ [1] "AAA" "AAG" "AAC" "AAU" "AGA" "AGG" "AGC" "AGU" "ACA" "ACG" "ACC"
+[12] "ACU" "AUA" "AUG" "AUC" "AUU" "GAA" "GAG" "GAC" "GAU" "GGA" "GGG"
+[23] "GGC" "GGU" "GCA" "GCG" "GCC" "GCU" "GUA" "GUG" "GUC" "GUU" "CAA"
+[34] "CAG" "CAC" "CAU" "CGA" "CGG" "CGC" "CGU" "CCA" "CCG" "CCC" "CCU"
+[45] "CUA" "CUG" "CUC" "CUU" "UAA" "UAG" "UAC" "UAU" "UGA" "UGG" "UGC"
+[56] "UGU" "UCA" "UCG" "UCC" "UCU" "UUA" "UUG" "UUC" "UUU"
+```
+- more packages can be found on CRAN and Bioconductor. Alternatively, the `sos` package has the `findFn` function to find function based on description.
+  - e.g. `sos::findFn("moving average")`
+
+
+### R Syntax
+- don't name variables with names that are reserved for function parameters (e.g. `col`) or commands for the debugger (e.g. `c`, `f`).  
+
+
+### R Scalars and Vectors  
+**Scalars**
+- vectors of length 1
+- use L (e.g. c <- 7L) to initialize an integer
+- floating point error: due to how numbers are stored in binary on the computer, decimal numbers may not be stored exactly.
+```
+> objectInfo( as.numeric("3.141592653") ) 
+object contents:[1] 3.141592653000000012753
+```
+
+**Vectors**
+- an ordered list of items of the same type.
+- `c()`: concatenates items into a vector.
+  - hierarchy for coercion is: raw < logical < integer < double < complex < character < list.
+- use negative indices to exclude elements/rows. e.g. `a <- -(1:4)` excludes the first four elements.
+- `summary(myVec)` returns min, 1st quadrant, median, mean, 3rd quadrant, max.
+- in 3D, the order of the indices is `[<rows>, <columns>, <slices>]`.
+
+**Data Frames**
+- read .tsv files or .csv files into a data frame using `read.table()`.
+- `objectInfo(df)` returns the structure of the data frame.
+
+**Lists**
+- can contain elements of different types.
+- create a list using `list()` function.
+- elements can be accessed by their index using `[[]]`, or by their name using the `$` operator.
+
+**Subsetting and Filtering**
+
+`grep()`
+- matches substrings in strings, `grep(<substring>, <strings>)`
+- use `^` to look for strings that start with the substring.
+- `grepl()` returns a logical vector of the same length as the input, which is `TRUE` if the string contains the substring, and `FALSE` otherwise.
+
+**Control Structures**
+- in for loops, use `seq_along(n)` instead of `range(n)` since `range` would output an error if the vector has length 0, but `seq_along` will simply not run the loop.  
+
+**Plots**
+- went through many types and customization options for plots in R. 
+- for future references: [R Plots](https://bcb420-2023.github.io/R_basics/r-plots.html#task-27)
+
+**Coding Style**
+- define global constants at the beginning of the code and use all caps
+- don’t import entire package via `library()`, instead use the `::()` syntax to specify the functions (e.g. `package::function(argument)`)
+
+Global State
+- don’t use global assignment `<<-` in functions.
+- use `set.seed()` outside of the function to reproduce the same output. Make sure to reset the Random Number Generator with `set.seed(NULL)` after.
+- use `writeRDS()` / `readRDS()` instead of `save()` / `load()` to avoid accidentally overwriting objects with the same name. 
+
+Functions and Conditionals
+- write out function arguments even if they're the default. e.g. `sort(x, decreasing = FALSE)`
+- use `return(invisible(NULL))` if the function doesn’t return anything
+
+- end code with an `# [END]` comment
 
 ## Bioinformatics Basics
 
@@ -43,3 +118,25 @@
 # Reference
 
  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
