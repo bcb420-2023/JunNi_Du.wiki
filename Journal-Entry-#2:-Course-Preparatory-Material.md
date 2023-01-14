@@ -24,6 +24,10 @@
 
 
 ## R Basics
+- R and RStudio are already installed.
+- Docker was installed & configured in [Account Set up](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%231:-Account-Set-up).
+
+### Task 5
 
 ## Bioinformatics Basics
 
