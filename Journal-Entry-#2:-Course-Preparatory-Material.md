@@ -53,7 +53,7 @@ Note: not all topics are recorded in this journal since there is an overlap with
 ### R Scalars and Vectors  
 **Scalars**
 - vectors of length 1
-- use L (e.g. c <- 7L) to initialize an integer
+- use L (e.g. `c <- 7L`) to initialize an integer
 - floating point error: due to how numbers are stored in binary on the computer, decimal numbers may not be stored exactly.
 ```
 > objectInfo( as.numeric("3.141592653") ) 
@@ -129,15 +129,32 @@ Abstractions: concepts that map to biological entities and can be represented in
       - Durability: A committed transaction remains permanently committed, even in the event that the database crashes or later errors occur.
 - most concepts regarding data models are similar to what was taught in CSC343.
 
-# Result
+### Bioinformatics Databases
+- Primary databases are archives of experimental results (e.g. GenBank, dbEST, PDB, PubMed).
+- Secondary databases curate compilations and interpretations (e.g. RefSeq, SwissProt, UniGene).
 
+- Browsed through the current Database Issue fo NAR, and visited the current Web Service Issue of NAR.
+
+### NCBI Database and Services
+- explored the NCBI database and searched for protein "mbp1".
+- explored advanced search options using the [Entrez](https://www.ncbi.nlm.nih.gov/books/NBK3837/) system.
+
+#### A Shortcut to Access Literature via UofT Library Access
+```
+javascript:(function(){var url=window.location.href;var re=/\/([\w.]+)\/(.*$)/;var match=url.match(re);var newURL="http://"+match[1]+".myaccess.library.utoronto.ca/"+match[2];window.location.href=newURL;})();void 0
+```
+Save the above code as a bookmark, and when you encounter a journal that requires subscriptions, click on the bookmark and it will take you to the UofT login page.
+
+# Result
+- worked through the general course prep, R basics, and Bioinformatics basics material.
 
 # Conclusion
-**Next Step:**
+- most content overlaps with MGY441, but some areas needed to be refreshed.
+**Next Step:** Do the mock quiz next Tuesday.
 
 
 # Reference
-
+Steipe, B., & Isserlin, R. (2019). 
  
 
 
