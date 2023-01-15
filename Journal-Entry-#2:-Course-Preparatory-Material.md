@@ -150,12 +150,14 @@ Save the above code as a bookmark, and when you encounter a journal that require
 
 # Conclusion
 - most content overlaps with MGY441, but some areas needed to be refreshed.  
+
 **Next Step:** Do the mock quiz next Tuesday.
 
 
 # Reference
-Steipe, B., & Isserlin, R. (2019). 
- 
+Steipe, B. (2017). Bioinfo Prep. [https://bcb420-2023.github.io/Bioinfo_Basics/](https://bcb420-2023.github.io/Bioinfo_Basics/)  
+Steipe, B., & Isserlin, R. (2019). General Course Prep. [https://bcb420-2023.github.io/General_course_prep/](https://bcb420-2023.github.io/General_course_prep/)  
+Steipe, B., & Isserlin, R. (2019). R Basics. [https://bcb420-2023.github.io/R_basics/](https://bcb420-2023.github.io/R_basics/)
 
 
 
