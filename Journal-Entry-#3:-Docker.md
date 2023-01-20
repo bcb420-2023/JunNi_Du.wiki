@@ -4,7 +4,7 @@ This journal entry is for the submission of [Homework assignment - Docker](https
 **Objective:**  
 - Create a Docker image based on the bcb420-base-image.
 - Add the corresponding packages to the image.
-- Create a RNotebook in the image that contains the matrix as outlined in the instructions.
+- Create an R Notebook in the image that contains the matrix as outlined in the instructions.
 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2022-01-20  
 **Data Completed:** &nbsp; 2022-01-20  
@@ -32,22 +32,22 @@ Note that this line needs to be run **in the directory that contains the dockerf
 1. Build docker image with
 `docker build -t hw_journal_docker .`  
 2. Run with `docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 hw_journal_docker`
-3. Open up a browser and type localhost:8787 into the URL bar.  
+3. Open up a browser and type `localhost:8787` into the URL bar.  
   Username: rstudio  
   Password: changeit
 
 ## R Notebook
-
+Created the R Notebook and coded the matrix and fold change as outlined in the instruction.  
+For each gene, the fold change is calculated as the log (base 2) ratio of the average of the 5 conditioned trials over the average of the 5 control trials.
 
 # Result
-
-
+The Dockerfile and R Notebook can be are located [here](https://github.com/bcb420-2023/JunNi_Du/tree/main/journal_entry_Docker).
 
 # Conclusion
-
-**Next Step:**
-
+- Completed the given tasks.
+- Gained a better understanding of Docker files, images, and containers, and how to work using a Docker image.
 
 # Reference
-
+- Docker (2023). Containerize an application. [https://docs.docker.com/get-started/02_our_app/](https://docs.docker.com/get-started/02_our_app/)
+- Steipe, B., & Isserlin, R. (2022). Docker. [https://bcb420-2023.github.io/R_basics/index.html#docker](https://bcb420-2023.github.io/R_basics/index.html#docker) 
  
