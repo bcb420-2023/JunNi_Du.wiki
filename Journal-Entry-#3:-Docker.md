@@ -28,9 +28,9 @@ RUN R -e "install.packages('pheatmap', dependencies=TRUE, repos='http://cran.rst
 
 
 ## Build and Run the Image
+Note that this line needs to be run **in the directory that contains the dockerfile**.
 1. Build docker image with
 `docker build -t hw_journal_docker .`  
-  Note that this line needs to be run in the directory that contains the dockerfile.
 2. Run with `docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 hw_journal_docker`
 
 
