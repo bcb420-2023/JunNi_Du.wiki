@@ -1,1 +1,30 @@
-https://q.utoronto.ca/courses/294979/assignments/996631
+This journal entry is for the submission of [Homework assignment - Docker](https://q.utoronto.ca/courses/294979/assignments/996631).
+
+# Objective
+**Objective:**  
+- Create a Docker image based on the bcb420-base-image.
+- Add the corresponding packages to the image.
+- Create a RNotebook in the image that contains the matrix as outlined in the instructions.
+
+**Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2022-01-20  
+**Data Completed:** &nbsp; 2022-01-20  
+**Estimated Time:** &nbsp;&nbsp; 2 hr  
+**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2 hr  
+
+
+# Procedure
+## 
+
+
+# Result
+
+
+
+# Conclusion
+
+**Next Step:**
+
+
+# Reference
+
+ 
