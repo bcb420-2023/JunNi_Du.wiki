@@ -32,7 +32,9 @@ Note that this line needs to be run **in the directory that contains the dockerf
 1. Build docker image with
 `docker build -t hw_journal_docker .`  
 2. Run with `docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 hw_journal_docker`
-
+3. Open up a browser and type localhost:8787 into the URL bar.  
+  Username: rstudio  
+  Password: changeit
 
 ## R Notebook
 
