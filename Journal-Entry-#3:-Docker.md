@@ -13,7 +13,11 @@ This journal entry is for the submission of [Homework assignment - Docker](https
 
 
 # Procedure
-## 
+## Create Docker Image
+
+## Build and Run the Image
+
+## R Notebook
 
 
 # Result
