@@ -47,6 +47,6 @@ For each gene, the fold change is calculated as the log (base 2) ratio of the av
 - Gained a better understanding of Docker files, images, and containers, and how to work using a Docker image.
 
 # Reference
-- Docker (2023). Containerize an application. [https://docs.docker.com/get-started/02_our_app/](https://docs.docker.com/get-started/02_our_app/)
-- Steipe, B., & Isserlin, R. (2022). Docker. [https://bcb420-2023.github.io/R_basics/index.html#docker](https://bcb420-2023.github.io/R_basics/index.html#docker) 
+> [1] Docker (2023). Containerize an application. [https://docs.docker.com/get-started/02_our_app/](https://docs.docker.com/get-started/02_our_app/)  
+> [2] Steipe, B., & Isserlin, R. (2022). Docker. [https://bcb420-2023.github.io/R_basics/index.html#docker](https://bcb420-2023.github.io/R_basics/index.html#docker) 
  
