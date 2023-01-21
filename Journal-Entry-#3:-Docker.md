@@ -41,10 +41,9 @@ Created the R Notebook and coded the matrix and fold change as outlined in the i
 For each gene, the fold change is calculated as the log (base 2) ratio of the average of the 5 conditioned trials over the average of the 5 control trials.
 
 # Result
-The Dockerfile and R Notebook can be are located [here](https://github.com/bcb420-2023/JunNi_Du/tree/main/journal_entry_Docker).
+- Completed the given tasks. The Dockerfile and R Notebook can be located [here](https://github.com/bcb420-2023/JunNi_Du/tree/main/journal_entry_Docker).
 
 # Conclusion
-- Completed the given tasks.
 - Gained a better understanding of Docker files, images, and containers, and how to work using a Docker image.
 
 # Reference
