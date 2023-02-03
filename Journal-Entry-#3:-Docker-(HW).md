@@ -6,8 +6,8 @@ This journal entry is for the submission of [Homework assignment - Docker](https
 - Add the corresponding packages to the image.
 - Create an R Notebook in the image that contains the matrix as outlined in the instructions.
 
-**Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2022-01-20  
-**Data Completed:** &nbsp; 2022-01-20  
+**Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2023-01-20  
+**Data Completed:** &nbsp; 2023-01-20  
 **Estimated Time:** &nbsp;&nbsp; 2 hr  
 **Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2 hr  
 
