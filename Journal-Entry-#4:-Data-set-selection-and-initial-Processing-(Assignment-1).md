@@ -7,7 +7,7 @@ This journal entry is for the submission of [Assignment #1 - Data set selection 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023-02-02  
 **Data Completed:** &nbsp;2023-02   
 **Estimated Time:** &nbsp;&nbsp;5 hrs   
-**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 10 hrs  
 
 
 # Procedure
@@ -23,8 +23,15 @@ This journal entry is for the submission of [Assignment #1 - Data set selection 
 * Most of the genes are already in their HUGO gene symbol form, but a few of them are in Genbank Accession ID form or other unknown formats. There isn't a specific attribute in `getBM` for accession IDs, and so I attempted to map the Accession IDs using instructions in this post on BioStar: https://www.biostars.org/p/213008/ using attribute `protein_id` and `embl`, but it didn't yield any matches. The total number of unmapped genes only comprise of 6.8% of the total number of genes, so removing them does not reduce the size of the data set too much.
 
 ## Apply Normalization
+* Used TMM normalization since the data is near-normally distributed.
+* Plots before and after normalization looks the same. This could possible due to the data being close to normally distributed already.
+
 # Result
+* All of the plots and data can be found in the report: [Rmd](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.Rmd) [HTML](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.html)
+* Ran the Docker code snippet posted on the Quercus assignment page and I was able to compile my report.
 
 # Conclusion
+* It was challenging to find a suitable data set. Some were to complicated or poorly presented, or un-suitable for this assignment (e.g. mouse).
+* I expected my data set to be easy to work with since most are already in HUGO gene symbol format, but it turns out to be more complicated as the ones missing the gene symbol are annotated with several different formats.
 
 # Reference
