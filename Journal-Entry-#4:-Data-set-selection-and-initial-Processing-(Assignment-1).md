@@ -7,7 +7,7 @@ This journal entry is for the submission of [Assignment #1 - Data set selection 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023-02-02  
 **Data Completed:** &nbsp;2023-02   
 **Estimated Time:** &nbsp;&nbsp;5 hrs   
-**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 10 hrs  
+**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10 hrs  
 
 
 # Procedure
@@ -35,3 +35,4 @@ This journal entry is for the submission of [Assignment #1 - Data set selection 
 * I expected my data set to be easy to work with since most are already in HUGO gene symbol format, but it turns out to be more complicated as the ones missing the gene symbol are annotated with several different formats.
 
 # Reference
+See the Reference section of the [html report](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.html) or the [BibTeX file](https://github.com/bcb420-2023/JunNi_Du/blob/main/misc/a1.bib).
