@@ -31,8 +31,8 @@ The full gnomAD datasets are released publicly via https://gnomad.broadinstitute
 A web version of the database is also available at https://gnomad.broadinstitute.org/ for quick lookups for single genes.
 
 5. **How is the data formatted and released? Does it exist in some sort of standard file format?**  
-The core dataset is released in Variant Call Format (VCF), with one file for each chromosome. The core dataset is also available as a [BigQuery dataset](https://console.cloud.google.com/marketplace/product/broad-institute/gnomad), available on Google Cloud.  
-Datasets from secondary analyses, 
+The core dataset is released in Variant Call Format (VCF), with one file for each chromosome. The core dataset is also available as a [BigQuery dataset](https://console.cloud.google.com/marketplace/product/broad-institute/gnomad), available on Google Cloud, and as a [Hail Table](https://hail.is/docs/0.2/hail.Table.html).  
+Datasets from secondary analyses are released in a few different formats, depending on the nature of the dataset. For example, the structural variants dataset is released in VCF and Browser Extensible Data (BED) format, and the loss-of-function curation results are released in a Tab-Separated Values (TSV) format.
 
 6. **What identifiers are associated with these annotations?**  
 
