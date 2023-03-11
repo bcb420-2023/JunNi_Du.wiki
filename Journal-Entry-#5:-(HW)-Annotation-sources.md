@@ -10,8 +10,8 @@
 
 # Procedure
 ## Finding an Annotation Data Set ## 
+Based on Lecture 7, I selected [gnomeAD (Genome Aggregation Database)](https://gnomad.broadinstitute.org/) as the annotation source to explore for this journal entry.
 
-https://gnomad.broadinstitute.org/
 # Result
 **What sort of data is it? What sort of information does it offer us?**
 
