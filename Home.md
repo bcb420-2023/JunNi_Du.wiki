@@ -10,7 +10,8 @@ Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
 1. [Account Set up](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%231:-Account-Set-up)  
 2. [Course Preparatory Material](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%232:-Course-Preparatory-Material)  
 3. [Docker (Homework)](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%233:-Docker-(HW))
-4. [**Data set selection and initial Processing. (Assignment 1)**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%234:-Data-set-selection-and-initial-Processing-(Assignment-1)) [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.html)
+4. [**Data set selection and initial Processing. (Assignment 1)**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%234:-Data-set-selection-and-initial-Processing-(Assignment-1)) 
+    - [HTML Report](https://bcb420-2023.github.io/JunNi_Du/a1.html)
 5. [Annotation Sources (Homework)](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%235:-(HW)-Annotation-sources)
 
 
