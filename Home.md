@@ -13,5 +13,6 @@ Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
 4. [**Data set selection and initial Processing. (Assignment 1)**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%234:-Data-set-selection-and-initial-Processing-(Assignment-1)) 
     - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.html)
 5. [Annotation Sources: gnomAD (Homework)](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%235:-(HW)-Annotation-Sources:-gnomAD)
+6. [G:Profiler (Homework)](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%236:-(HW)-G:Profiler)
 
 
