@@ -60,7 +60,7 @@ The Cancer Genome Atlas (TCGA) classified high-grade serous ovarian carcinoma (H
     - **Differentiated**: characterized by high expression of ovarian tumor markers (MUC16, MUC1) and with expression of the secretory fallopian tube maker (SLPI).
     - **Proliferative**: characterized by high expression of transcription factors such as (HMGA2, SOX11), low expression of ovarian tumor markers (MUC1, MUC16) and high expression of proliferation markers (MCM2, PCNA).  
 
-The provided list of genes most likely represents the **immunoreactive** subtype of ovarian cancer expression. For all three data sources, the most significant terms associated with this gene set are related to immune system process and response, leukocyte activation, cytokine signalling, T cell activation, etc., which all fall under the ontology of the immune system. 
+The provided list of genes most likely represents the **immunoreactive** subtype of ovarian cancer expression. For all three data sources, the most significant terms (with the smallest p-values) associated with this gene set are related to immune system process and response, leukocyte activation, cytokine signalling, T cell activation, etc., which all fall under the ontology of the immune system. 
 
 
 6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
