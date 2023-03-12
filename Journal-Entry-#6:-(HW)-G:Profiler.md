@@ -10,7 +10,7 @@
 
 # Procedure
 ## Running the g:profiler Enrichment Analysis
-Following the instruction, I downloaded [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as input and ran a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters (other parameters remained default):
+Following the instruction, I downloaded [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as input and ran a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis [2] with the following parameters (other parameters remained default):
 - Data sources: Reactome (REAC), GO biological process (GO:BP), and Wiki pathways (WP)
 - Multiple hypothesis testing: Benjamini hochberg
 
@@ -54,11 +54,20 @@ The top terms after enforcing a size limit between 5 and 200 genes are shown bel
 
 The top term for Reactome and GO biological process did change after limiting the size of the returned genesets to 5 to 200, while the top term for Wiki pathways remained the same. This is expected since the term size for the original top terms for Reactome (Immune System: 220) and GO biological process (immune system process: 290) are both larger than 200, which would have been filtered after the size restriction. The top term for the original WikiPathways has a size of 88, which is still within the constraint after filtering.
 
-5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
+5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**  
+The Cancer Genome Atlas (TCGA) classified high-grade serous ovarian carcinoma (HGSOC) into four molecular subtypes [1]:
+    - **Mesenchymal**: a mesenchymal subtype with high expression of N/P-cadherins
+    - **Immunoreactive**: an immunoreactive expression subtype associated with infiltration of immune cells
+    - **Differentiated**: 
+    - **Proliferative**: 
+This list most likely represents the immunoreactive subtype of ovarian cancer expression. Top terms related to this gene set are comprised of immune system process and response, leukocyte activation, cytokine signalling, T cell activation 
+
+
 6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
 # Conclusion
 
 
 # Reference
-> [1]
+> [1] Chen, G. M., Kannan, L., Geistlinger, L., Kofia, V., Safikhani, Z., Gendoo, D. M. A., Parmigiani, G., Birrer, M., Haibe-Kains, B., & Waldron, L. (2018). Consensus on Molecular Subtypes of High-Grade Serous Ovarian Carcinoma. Clinical Cancer Research, 24(20), 5037–5047. https://doi.org/10.1158/1078-0432.ccr-18-0784  
+> [2] Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1), W191–W198. https://doi.org/10.1093/nar/gkz369
