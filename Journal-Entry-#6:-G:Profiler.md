@@ -9,20 +9,51 @@
 
 
 # Procedure
-## Subheadin
+## Running the g:profiler Enrichment Analysis
 Following the instruction, I downloaded [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as input and ran a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters (other parameters remained default):
-- Data sources: Reactome, Go biologoical process, and Wiki pathways
+- Data sources: Reactome (REAC), GO biological process (GO:BP), and Wiki pathways (WP)
 - Multiple hypothesis testing: Benjamini hochberg
 
 # Result
+The result of the query can be found [here](https://biit.cs.ut.ee/gplink/l/xSGAqklbT4).  
+Note: More than one Ensembl ID was found for five of the genes in the list: _NCF1B, FOXP3, HLA-DQA1, ADAMS, SIGLEC5_. For these genes, the Ensembl ID with the most GO annotations is selected (if equal, the smaller Ensembl ID was selected).
 
 ## Answers to Questions in the Instruction
-1. **What is the top term returned in each data source?**
+1. **What is the top term returned in each data source?**  
 
-2. **How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)**
+| Data Source  | Top Term Name | Top Term ID |
+| --- | --- | --- |
+| GO biological process (GO:BP) | immune system process  | GO:0002376 | 
+| Reactome (REAC) | Immune System  | REAC:R-HSA-168256 |
+| Wiki pathways (WP) | Allograft rejection | WP:WP2328 |
+
+2. **How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)**  
+
+| Term Name | Term ID | # Genes in the Term (Geneset) |
+| --- | --- | --- |
+| immune system process | GO:0002376 | **2683** |
+| Immune System  | REAC:R-HSA-168256 | **2041** |
+| Allograft rejection | WP:WP2328 | **88** |
 
 3. **How many genes from our query are found in the above genesets?**
-4. **Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+
+| Term Name | Term ID | # Genes in the Term | # Genes in the Query | **# Genes in the Term (Geneset) AND in the Query** |
+| --- | --- | --- | --- | --- |
+| immune system process  | GO:0002376 | 2683 | 430 | **290** |
+| Immune System  | REAC:R-HSA-168256 | 2041 | 334 | **220** |
+| Allograft rejection | WP:WP2328 | 88 | 291 | **32**|
+
+4. **Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**   
+The top terms after enforcing a size limit between 5 and 200 genes are shown below:
+
+| Data Source  | Top Term Name | Top Term ID |
+| --- | --- | --- |
+| GO biological process (GO:BP) | antigen processing and presentation  | GO:0019882 | 
+| Reactome (REAC) | Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell  | REAC:R-HSA-198933 |
+| Wiki pathways (WP) | Allograft rejection | WP:WP2328 |
+
+The top term for Reactome and GO biological process did change after limiting the size of the returned genesets to 5 to 200, while the top term for Wiki pathways remained the same. This is expected since the term size for the original top terms for Reactome (Immune System: 220) and GO biological process (immune system process: 290) are both larger than 200, which would have been filtered after the size restriction. The top term for the original WikiPathways has a size of 88, which is still within the constraint after filtering.
+
 5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
