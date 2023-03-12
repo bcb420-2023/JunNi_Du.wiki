@@ -5,7 +5,7 @@ This journal entry is for the submission of [Assignment #1 - Data set selection 
 - 
 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023-02-02  
-**Data Completed:** &nbsp;2023-02   
+**Data Completed:** &nbsp;2023-02-14   
 **Estimated Time:** &nbsp;&nbsp;5 hrs   
 **Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10 hrs  
 
