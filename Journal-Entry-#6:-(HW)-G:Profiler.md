@@ -3,9 +3,9 @@
 - Practice running a G:Profiler query given a list of genes and interpret its results.
 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2023-03-11  
-**Data Completed:** &nbsp; 2023-  
+**Data Completed:** &nbsp; 2023-03-11  
 **Estimated Time:** &nbsp;&nbsp;  2 hrs  
-**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  hrs  
+**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2 hrs  
 
 # Procedure
 ## Running the g:profiler Enrichment Analysis
@@ -63,9 +63,10 @@ The Cancer Genome Atlas (TCGA) classified high-grade serous ovarian carcinoma (H
 The provided list of genes most likely represents the **immunoreactive** subtype of ovarian cancer expression. For all three data sources, the most significant terms (with the smallest p-values) associated with this gene set are related to immune system process and response, leukocyte activation, cytokine signalling, T cell activation, etc., which all fall under the ontology of the immune system. 
 
 
-6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
+6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**  
+TFEC is found in the following pathways from the GO:BP source:
 
-| term_name | term_id |
+| Term Name | Term ID |
 |---|---|
 | response to stimulus | GO:0050896 |
 | response to stress | GO:0006950 |
@@ -89,9 +90,12 @@ The provided list of genes most likely represents the **immunoreactive** subtype
 | response to abiotic stimulus | GO:0009628 |
 | positive regulation of cellular biosynthetic process | GO:0031328 |
 
-# Conclusion
+Based on the above, TFEC is associated with multiple cellular, metabolic, and biological processes. It is difficult to identify a more specific sub-area that TFEC is involved in. Based on TFEC's profile on GeneCards, it encodes a transcriptional activator that belongs to the micropthalmia family, which is involved in the regulation of multiple cellular processes.[3] Then, it makes sense that TFEC showed up in many loosely-related pathways.
 
+# Conclusion
+G:profiler is a convenient tool for identifying pathways and performing enrichment analyses for a group of genes. Similar to the identification of ovarian subtype in this exercise, I can think of its applications to the identification and subtyping of other diseases based on a patient's gene expression composition.
 
 # Reference
 > [1] Chen, G. M., Kannan, L., Geistlinger, L., Kofia, V., Safikhani, Z., Gendoo, D. M. A., Parmigiani, G., Birrer, M., Haibe-Kains, B., & Waldron, L. (2018). Consensus on Molecular Subtypes of High-Grade Serous Ovarian Carcinoma. Clinical Cancer Research, 24(20), 5037–5047. https://doi.org/10.1158/1078-0432.ccr-18-0784  
 > [2] Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1), W191–W198. https://doi.org/10.1093/nar/gkz369
+> [3] TFEC transcription factor EC [Homo sapiens (human)] - Gene - NCBI. (n.d.). Www.ncbi.nlm.nih.gov. Retrieved March 12, 2023, from https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=22797
