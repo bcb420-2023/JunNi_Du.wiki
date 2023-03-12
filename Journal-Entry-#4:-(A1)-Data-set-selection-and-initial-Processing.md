@@ -2,7 +2,7 @@ This journal entry is for the submission of [Assignment #1 - Data set selection 
 
 # Objective
 **Objective:**  
-- 
+- Select a dataset of interest and perform pre-processing, visualization, and normalization.
 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023-02-02  
 **Data Completed:** &nbsp;2023-02-14   
