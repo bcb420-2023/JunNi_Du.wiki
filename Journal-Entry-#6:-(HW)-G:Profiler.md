@@ -65,6 +65,30 @@ The provided list of genes most likely represents the **immunoreactive** subtype
 
 6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
+| term_name | term_id |
+|---|---|
+| response to stimulus | GO:0050896 |
+| response to stress | GO:0006950 |
+| cellular response to stimulus | GO:0051716 |
+| positive regulation of biological process | GO:0048518 |
+| regulation of cellular process | GO:0050794 |
+| biological regulation | GO:0065007 |
+| regulation of biological process | GO:0050789 |
+| positive regulation of cellular process | GO:0048522 |
+| positive regulation of macromolecule metabolic process | GO:0010604 |
+| positive regulation of metabolic process | GO:0009893 |
+| negative regulation of cellular process | GO:0048523 |
+| negative regulation of biological process | GO:0048519 |
+| regulation of gene expression | GO:0010468 |
+| regulation of metabolic process | GO:0019222 |
+| regulation of macromolecule metabolic process | GO:0060255 |
+| cellular process | GO:0009987 |
+| positive regulation of nitrogen compound metabolic process | GO:0051173 |
+| negative regulation of metabolic process | GO:0009892 |
+| positive regulation of cellular metabolic process | GO:0031325 |
+| response to abiotic stimulus | GO:0009628 |
+| positive regulation of cellular biosynthetic process | GO:0031328 |
+
 # Conclusion
 
 
