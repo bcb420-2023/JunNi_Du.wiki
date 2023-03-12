@@ -55,11 +55,12 @@ The top term for Reactome and GO biological process did change after limiting th
 
 5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**  
 The Cancer Genome Atlas (TCGA) classified high-grade serous ovarian carcinoma (HGSOC) into four molecular subtypes [1]:
-    - **Mesenchymal**: a mesenchymal subtype with high expression of N/P-cadherins
-    - **Immunoreactive**: an immunoreactive expression subtype associated with infiltration of immune cells
-    - **Differentiated**: 
-    - **Proliferative**: 
-This list most likely represents the immunoreactive subtype of ovarian cancer expression. Top terms related to this gene set are comprised of immune system process and response, leukocyte activation, cytokine signalling, T cell activation 
+    - **Mesenchymal**:  characterized by high expression of HOX genes and markers for myofibroblasts (FAP) and microvascular pericytes (ANGPTL2, ANGPTL1), which are suggestive of increased stromal components.
+    - **Immunoreactive**: characterized by high expression of T-cell chemokine ligands (CXCL11, CXCL10) and the receptor (CXCR3), indicating an immune cell infiltration.
+    - **Differentiated**: characterized by high expression of ovarian tumor markers (MUC16, MUC1) and with expression of the secretory fallopian tube maker (SLPI).
+    - **Proliferative**: characterized by high expression of transcription factors such as (HMGA2, SOX11), low expression of ovarian tumor markers (MUC1, MUC16) and high expression of proliferation markers (MCM2, PCNA).  
+
+The provided list of genes most likely represents the **immunoreactive** subtype of ovarian cancer expression. For all three data sources, the most significant terms associated with this gene set are related to immune system process and response, leukocyte activation, cytokine signalling, T cell activation, etc., which all fall under the ontology of the immune system. 
 
 
 6. **Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
