@@ -1,12 +1,11 @@
 # Objective
 **Objective:**  
-- objective 1
+- Practice running a G:Profiler query given a list of genes and interpret its results.
 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2023-03-11  
 **Data Completed:** &nbsp; 2023-  
-**Estimated Time:** &nbsp;&nbsp;  hrs  
+**Estimated Time:** &nbsp;&nbsp;  2 hrs  
 **Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  hrs  
-
 
 # Procedure
 ## Running the g:profiler Enrichment Analysis
