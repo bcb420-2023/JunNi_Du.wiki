@@ -91,6 +91,9 @@ WP | Nuclear receptors meta-pathway | 2.34e-02 | Glucocorticoid receptor pathway
 
 Notice that Wikipathways returned "Pathogenesis of SARS-CoV-2 mediated by nsp9-nsp10 complex" as the top hit for the down-regulated genes and all significantly differentially expressed genes. Glucocorticoids do have some involvement in viral replication due to their immunosuppressive properties and are often used as a medication for viral infection patients. However, the data set and the original paper are unrelated to SARS-Cov-2. If I only used Wikipathways for my enrichment analysis, I would have arrived at some off-point conclusions. However, if I were to holistically see all outputs from the four sources, I could see that GC are primarily involved in the immune system and the signalling pathways of several immune cells (e.g. T-cells, neutrophils, and some classes of innate lymphoid cells (as indicated by cytokine production).)
 
+### Note on Manhattan Plot
+`gprofiler2::gostplot()` provides the option to create interactive Manhattan plots for the g:Profiler outputs. However, it is returned as a [plotly](https://plotly.com/r/) object, and I had issues with adding a title to the plot. I ended up doing a workaround where the title is directly typed in the .Rmd file as bold text, and the code to generate the plot is hidden (with `echo=FALSE`) so that it does not get in the way between the figure title and figure. 
+
 # Result
 
 The .Rmd file of the A2 report can be found [here](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.Rmd).
