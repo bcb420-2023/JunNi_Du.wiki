@@ -105,6 +105,7 @@ The differential expression analysis and over-representation enrichment analysis
 
 # Reference
 > [1] Heatmap: Constructor method for Heatmap class. RDocumentation.[https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap](https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap)
+
 > [2] Ruth I. [Lecture 6 - differential expression](https://q.utoronto.ca/courses/294979/files/24035541?module_item_id=4287845). 2022.
 
 > For a complete list of references used in the report, see the Reference section of the [html report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.html) or the [BibTeX file](https://github.com/bcb420-2023/JunNi_Du/blob/main/misc/a2.bib).
