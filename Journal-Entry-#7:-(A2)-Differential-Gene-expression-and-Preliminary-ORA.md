@@ -2,8 +2,9 @@ This journal entry is for the submission of [Assignment #2 - Differential Gene e
 
 # Objective
 **Objective:**  
-- using the normalized expression data from Assignment 1, rank your genes according to differential expression.
-- Perform thresholded over-representation analysis to highlight dominant themes of the top set of genes in the dataset
+- Using the normalized expression data from Assignment 1, perform differential gene expression analysis using models from the limma or edgeR package.
+- Visualize genes that are significantly differentially expressed using Volcano plots and heat maps.
+- Perform thresholded over-representation analysis to highlight dominant pathways of the top set of genes in the dataset.
 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023-03-11  
 **Data Completed:** &nbsp;2023-03-20     
@@ -104,7 +105,7 @@ docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bc
 The differential expression analysis and over-representation enrichment analysis show that the presence of glucocorticoid (dexamethasone) has a significant effect on many of the immune system pathways. It downregulates the production and signalling of certain immune cells, such as T-cells, neutrophils, and innate lymphoid cells, while upregulating certain metabolic pathways, such as lipolysis and gluconeogenesis. All of these directly or indirectly support the findings in our enrichment analysis, which affirms that the analyses are accurate and the dataset is of high quality that can be used for further analyses.
 
 # Reference
-> [1] Heatmap: Constructor method for Heatmap class. RDocumentation.[https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap](https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap)  
+> [1] Heatmap: Constructor method for Heatmap class. RDocumentation. [https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap](https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap)  
 > [2] Ruth I. [Lecture 6 - differential expression](https://q.utoronto.ca/courses/294979/files/24035541?module_item_id=4287845). 2022.
 
 > For a complete list of references used in the report, see the Reference section of the [html report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.html) or the [BibTeX file](https://github.com/bcb420-2023/JunNi_Du/blob/main/misc/a2.bib).
