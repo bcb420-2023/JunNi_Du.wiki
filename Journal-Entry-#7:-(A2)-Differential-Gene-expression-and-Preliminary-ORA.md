@@ -104,8 +104,7 @@ docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bc
 The differential expression analysis and over-representation enrichment analysis show that the presence of glucocorticoid (dexamethasone) has a significant effect on many of the immune system pathways. It downregulates the production and signalling of certain immune cells, such as T-cells, neutrophils, and innate lymphoid cells, while upregulating certain metabolic pathways, such as lipolysis and gluconeogenesis. All of these directly or indirectly support the findings in our enrichment analysis, which affirms that the analyses are accurate and the dataset is of high quality that can be used for further analyses.
 
 # Reference
-> [1] Heatmap: Constructor method for Heatmap class. RDocumentation.[https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap](https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap)
-
+> [1] Heatmap: Constructor method for Heatmap class. RDocumentation.[https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap](https://www.rdocumentation.org/packages/ComplexHeatmap/versions/1.10.2/topics/Heatmap)  
 > [2] Ruth I. [Lecture 6 - differential expression](https://q.utoronto.ca/courses/294979/files/24035541?module_item_id=4287845). 2022.
 
 > For a complete list of references used in the report, see the Reference section of the [html report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.html) or the [BibTeX file](https://github.com/bcb420-2023/JunNi_Du/blob/main/misc/a2.bib).
