@@ -70,7 +70,7 @@ Therefore, I decided to use the treatment-only model for enrichment analysis.
 
 ## Thresholded Over-Representation Analysis
 
-When selecting which annotation data source to use for ORA, I initially only selected GO Biological Pathway. However, I recalled in the [G:Profiler homework](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%236:-(HW)-G:Profiler) that there could be some variations of the top results returned from each data source, either due to biases or the innate differences between the sources. Therefore, I decided to use all four biological pathways that are available on g:profiler (GO Biological Pathway (GO:BP), Kyoto Encyclopedia of Genes and Genomes (KEGG), Reactome (REAC), and Wikipathways (WK)) and extract the top two terms (smallest p-values) from each data source in order to obtain a majority consensus. This approach has been proven to be beneficial in the final result:
+When selecting which annotation data source to use for ORA, I initially only selected GO Biological Pathway. However, I recalled in the [G:Profiler homework](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%236:-(HW)-G:Profiler) that there could be some variations in the top results returned from each data source, either due to biases or the innate differences between the sources. Therefore, I decided to use all four biological pathways that are available on g:profiler (GO Biological Pathway (GO:BP), Kyoto Encyclopedia of Genes and Genomes (KEGG), Reactome (REAC), and Wikipathways (WK)) and extract the top two terms (smallest p-values) from each data source in order to obtain a majority consensus. This approach has been proven to be beneficial in the final result:
 
 <body>
 <!--StartFragment-->
@@ -89,7 +89,7 @@ WP | Nuclear receptors meta-pathway | 2.34e-02 | Glucocorticoid receptor pathway
 <!--EndFragment-->
 </body>
 
-Notice that Wikipathways returned "Pathogenesis of SARS-CoV-2 mediated by nsp9-nsp10 complex" as the top hit for the down-regulated genes and all significant differentially expressed genes. Glucocorticoids do have some involvement in viral replication due to their immunosuppressive properties and is often used as a medication for viral infection patients. However, the data set and the original paper are unrelated to SARS-Cov-2. If I only used Wikipathways for my enrichment analysis, I would have arrived at some skewed conclusions. However, if I were to holistically see all outputs from the four sources, I could see that GC are primarily involved in the immune system and the signalling pathways of several immune cells (e.g. T-cells, neutrophils, and some classes of innate lymphoid cells (as indicated by cytokine production).)
+Notice that Wikipathways returned "Pathogenesis of SARS-CoV-2 mediated by nsp9-nsp10 complex" as the top hit for the down-regulated genes and all significantly differentially expressed genes. Glucocorticoids do have some involvement in viral replication due to their immunosuppressive properties and are often used as a medication for viral infection patients. However, the data set and the original paper are unrelated to SARS-Cov-2. If I only used Wikipathways for my enrichment analysis, I would have arrived at some off-point conclusions. However, if I were to holistically see all outputs from the four sources, I could see that GC are primarily involved in the immune system and the signalling pathways of several immune cells (e.g. T-cells, neutrophils, and some classes of innate lymphoid cells (as indicated by cytokine production).)
 
 # Result
 
