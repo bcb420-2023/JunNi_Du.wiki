@@ -16,4 +16,4 @@ Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
 6. [(Homework) G:Profiler](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%236:-(HW)-G:Profiler)
 7. [**(Assignment 2) Differential Gene expression and Preliminary ORA**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%237:-(A2)-Differential-Gene-expression-and-Preliminary-ORA)
     - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.html)
-
+8. [(Homework) GSEA](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%238:-(HW)-GSEA)
