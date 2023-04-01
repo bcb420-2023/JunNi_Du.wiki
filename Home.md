@@ -7,14 +7,22 @@ This wiki contains my course journal and assignments for BCB420.
 Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
 
 # Journal
+
+## Assignments
+1. [**(Assignment 1) Data set selection and initial Processing.**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%234:-(A1)-Data-set-selection-and-initial-Processing) 
+    - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.html)
+2. [**(Assignment 2) Differential Gene expression and Preliminary ORA**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%237:-(A2)-Differential-Gene-expression-and-Preliminary-ORA)
+    - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.html)
+3. Assignment 3
+
+
+## Homework Journal Entries
 1. [Account Set up](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%231:-Account-Set-up)  
 2. [Course Preparatory Material](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%232:-Course-Preparatory-Material)  
-3. [(Homework) Docker](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%233:-(HW)-Docker)
-4. [**(Assignment 1) Data set selection and initial Processing.**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%234:-(A1)-Data-set-selection-and-initial-Processing) 
-    - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.html)
-5. [(Homework) Annotation Sources: gnomAD](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%235:-(HW)-Annotation-Sources:-gnomAD)
-6. [(Homework) G:Profiler](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%236:-(HW)-G:Profiler)
-7. [**(Assignment 2) Differential Gene expression and Preliminary ORA**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%237:-(A2)-Differential-Gene-expression-and-Preliminary-ORA)
-    - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.html)
-8. [(Homework) GSEA](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%238:-(HW)-GSEA)
-9. [FDR Methods](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%239:-FDR-Methods)
+3. [Docker](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%233:-(HW)-Docker)
+4. [Annotation Sources: gnomAD](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%235:-(HW)-Annotation-Sources:-gnomAD)
+5. [G:Profiler](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%236:-(HW)-G:Profiler)
+6. [GSEA](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%238:-(HW)-GSEA)
+
+## Other (Insights)
+1. [FDR Methods](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%239:-FDR-Methods)
