@@ -5,7 +5,7 @@ This journal entry is for the submission of [Homework assignment (Journal entry)
 - Perform GSEA pre-ranked enrichment analyses on a given gene expression dataset.
 
 **Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2023-03-27  
-**Data Completed:** &nbsp; 2023-03-27  
+**Data Completed:** &nbsp; 2023-04-01    
 **Estimated Time:** &nbsp;&nbsp; 2 hrs  
 **Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2 hrs  
 
