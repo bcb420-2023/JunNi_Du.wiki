@@ -43,5 +43,5 @@ In summary, the FDR is an important statistical concept that helps researchers c
 
 # Reference
 > [1] RDocumentation. p.adjust. https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/p.adjust  
-> [2] Zach. [A Guide to the Benjamini-Hochberg Procedure](
-https://www.statology.org/benjamini-hochberg-procedure/#:~:text=Suppose%20researchers%20are%20willing%20to,%3D%20rank%20of%20p%2Dvalue.)2020.
+> [2] Zach. [A Guide to the Benjamini-Hochberg Procedure.](
+https://www.statology.org/benjamini-hochberg-procedure/#:~:text=Suppose%20researchers%20are%20willing%20to,%3D%20rank%20of%20p%2Dvalue.) 2020.
