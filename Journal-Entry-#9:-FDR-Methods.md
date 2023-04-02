@@ -36,13 +36,12 @@ The most common way to perform FDR corrections in R is via the [`p.adjust()`](ht
 - Hochberg (`"hochberg"`)
 - Hommel (`"hommel"`) 
 
-(as I'm typing this out, I can't help but realize that all these mathematician/statistician have really similar-sounding names!)
+(as I'm typing this out, I can't help but realize that all these mathematicians/statisticians have really similar-sounding names!)
 
 # Conclusion
-In summary, the FDR is an important statistical concept that helps researchers control the risk of making false discoveries. Different FDR methods have their own advantages and disadvantages, and the choice of method should depend on the nature of the data and the research question. Ultimately, the appropriate use of FDR can enhance the validity and reproducibility of scientific findings.
-
-
-
+In summary, the FDR is an important statistical concept that helps researchers control the risk of making false discoveries. Different FDR methods have their own advantages and disadvantages, and the choice of method should depend on the nature of the data and the research question. Ultimately, the appropriate use of FDR can enhance the validity and reproducibility of scientific findings. Still, it is not a definitive test; failing an FDR test does not necessarily invalidates the findings, and passing the FDR correction does not guarantee that the finding is significant.
 
 # Reference
-> [1]
+> [1] RDocumentation. p.adjust. https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/p.adjust  
+> [2] Zach. [A Guide to the Benjamini-Hochberg Procedure](
+https://www.statology.org/benjamini-hochberg-procedure/#:~:text=Suppose%20researchers%20are%20willing%20to,%3D%20rank%20of%20p%2Dvalue.)2020.
