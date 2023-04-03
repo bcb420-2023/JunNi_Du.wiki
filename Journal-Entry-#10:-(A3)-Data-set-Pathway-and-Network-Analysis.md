@@ -52,11 +52,13 @@ As you can see, the network contains a lot of clusters, but most of those are un
 ![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/gprofiler_up.png)
 ![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/gprofiler_down.png)
 
+_Manhattan plots of upregulated and downregulated ORA copied from Assignment 2_
+
 After the above procedures, I ended up with the final annotated enrichment map:
 
 ![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/EM_grouped.png)
 
-
+The rest of the report mostly consists of interpretation questions, thus I will not repeat myself here.
 
 # Result
 
@@ -69,8 +71,10 @@ docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bc
 
 # Conclusion
 
+Non-thresholded analysis serves a similar purpose as thresholded analysis in that they both aim to identify pathways related to a given set of differentially-expressed genes. Non-thresholded analysis has the advantage that it captures a broader picture of the molecular changes by including all genes, which can reveal novel pathways and functions but may also introduce noise and false positives. On top of that, non-thresholded analysis is generally more difficult to use and requires more knowledge in terms of statistics and bioinformatics. Ultimately, both are valid tools for gene enrichment analysis and the choice to use which depends on the research question, data quality, and biological context. 
 
 # Reference
-> 
-
+> [1] Isserlin, R. (2020, July 24). Enrichment Map Analysis Pipeline. Baderlab.github.io. https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html  
+> [2] Sawle, S. B. (2018, July 23). RNA-seq analysis in R. Bioinformatics-Core-Shared-Training.github.io. https://bioinformatics-core-shared-training.github.io/cruk-summer-school-2018/RNASeq2018/html/06_Gene_set_testing.nb.html#fgsea  
+>  
 > For a complete list of references used in the report, see the Reference section of the [html report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A3_JunNi_Du.html) or the [BibTeX file](https://github.com/bcb420-2023/JunNi_Du/blob/main/misc/a3.bib).
