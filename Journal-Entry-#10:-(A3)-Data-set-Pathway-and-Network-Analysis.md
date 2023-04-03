@@ -26,6 +26,38 @@ So, eventually I've decided to use the installer version of GSEA and export the 
 
 _Snapshot of GSEA output with max size = 200 and min size = 15._
 
+## Cytoscape
+
+First, I attempted to run Cytoscape in R using the `RCy3` package, following the tutorial. This quickly turned out to be failure as I was not able to connect to Cytoscape, either within the Docker environment or outside:
+
+```R
+> library(RCy3)
+> cytoscapePing ()
+Failed to execute: http://127.0.0.1:1234/v1/version
+Error in fromJSON(content, handler, default.size, depth, allowComments,  : 
+  Invalid JSON Node
+```
+Therefore, I've again decided to use the interactive installed version of Cytoscape to run the analysis.
+
+![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/GseaPreranked.png)
+
+_Initial preview of the network before annotation and adjustment._
+
+Initially, I was concerned that there is only one red dot (up-regulated) gene set in the network, and I tried to include more nodes by increasing the FDR q-value threshold. I tried FDR q-value threshold at 0.3, 0.35, and 0.4. At a threshold of 0.4, I was able to see more up-regulated gene sets being included, but also way more down-regulated gene sets being included as well. Below is an annotated enrichment map with FDR q-value threshold set to 0.4:
+
+![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/em_fdr04.png)
+
+As you can see, the network contains a lot of clusters, but most of those are unrelated or only remotely related to the topic of this dataset. Thus, I decided to keep the threshold at 0.25 and only have 1 up-regulated pathway. Part of the reason for this is that it aligns with the findings from the thresholded ORA in assignment 2, where only 2 pathways were significantly enriched in the up-regulated genes, while many more pathways are enriched in the down-regulated genes.
+
+![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/gprofiler_up.png)
+![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/gprofiler_down.png)
+
+After the above procedures, I ended up with the final annotated enrichment map:
+
+![](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/EM_grouped.png)
+
+
+
 # Result
 
 The .Rmd file of the A3 report can be found [here](https://github.com/bcb420-2023/JunNi_Du/blob/main/A3_JunNi_Du.Rmd).
