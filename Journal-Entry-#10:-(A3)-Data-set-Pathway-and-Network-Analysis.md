@@ -15,10 +15,16 @@ The dataset that I have selected from Assignment 1 is:
 
 The dataset evaluates the effect of the presence of Dexamethasone (DEX), a glucocorticoid medication, on gene expressions of human hematopoietic stem cells. It is a relatively simple and clean dataset, with three biological entities and two groups for each: control (CTRL) and conditioned (DEX).  (6 samples in total)
 
-
 # Procedure
-
 ## GSEA
+I first attempted to run GSEA in R, following the instructions [here](https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html). As well as an [online tutorial](https://bioinformatics-core-shared-training.github.io/cruk-summer-school-2018/RNASeq2018/html/06_Gene_set_testing.nb.html#fgsea) on using the `fgsea` package. It was a lot more complicated than I expect. After sorting out the pathways to the files, I had the issue with the function taking too long to run and freezing Rstudio. Looking at the instruction, the author mentioned that:
+> Gsea takes a long time to run.  If you have already run GSEA manually or previously there is no need to re-run GSEA.  Make sure the gsea results are in the current directory and the notebook will be able to find them and use them.
+
+So, eventually I've decided to use the installer version of GSEA and export the results to the directory. I initially set the max size to be 200, and min size to be 15, which are the parameters used in the GSEA homework entry. However, GSEA under these parameters only outputted 1 significantly up-regulated gene set at FDR < 0.25 (see screenshot below). I increased max size to 500 but it didn't yield any additional outputs. Eventually, on top of increasing the max, I decided to also loosen the significance threshold to be nominal p-value < 0.05, which gave me 327 upregulated and 345 downregulated gene sets.
+
+![gsea_max_200](https://github.com/bcb420-2023/JunNi_Du/blob/main/figures/A3/gsea_max200.png)
+
+_Snapshot of GSEA output with max size = 200 and min size = 15._
 
 # Result
 
