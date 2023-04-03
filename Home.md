@@ -13,7 +13,8 @@ Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
     - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/a1.html)
 2. [**(Assignment 2) Differential Gene expression and Preliminary ORA**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%2307:-(A2)-Differential-Gene-expression-and-Preliminary-ORA)
     - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A2_JunNi_Du.html)
-3. Assignment 3
+3. [**(Assignment 3) Data set Pathway and Network Analysis**](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%2310:-(A3)-Data-set-Pathway-and-Network-Analysis)
+    - [HTML Report](https://github.com/bcb420-2023/JunNi_Du/blob/main/A3_JunNi_Du.html)
 
 
 ## Homework Journal Entries
