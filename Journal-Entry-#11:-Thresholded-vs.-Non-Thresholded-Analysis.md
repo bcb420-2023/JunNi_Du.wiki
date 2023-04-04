@@ -21,6 +21,8 @@ The choice between thresholded and non-thresholded analysis depends on several f
 
 It is worth noting that both thresholded and non-thresholded analysis have their advantages and limitations. Thresholding the data can reduce noise and increase the power to detect relevant pathways, but it may also result in a loss of information and miss important biological signals. Non-thresholded analysis can capture a broader picture of the molecular changes and reveal novel pathways and functions, but it may also introduce noise and false positives.
 
+# Tool Options
+
 There are several software and tools available to perform thresholded and non-thresholded gene enrichment analyses. Here are some examples:
 
 * Thresholded Analysis: [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost) is a web-based tool for functional enrichment analysis and clustering of gene lists. It can be used to analyze high-throughput genomics data such as microarray and RNA-seq data in an interactive and user-friendly manner. The tool integrates data from various databases such as GO, KEGG, Reactome, and TRANSFAC to identify enriched biological pathways, Gene Ontology terms, transcription factor binding sites, and protein domains within a given gene set. 
