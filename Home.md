@@ -27,3 +27,4 @@ Contact: [junni.du@mail.utoronto.ca](mailto:junni.du@mail.utoronto.ca)
 
 ## Other (Insights)
 1. [FDR Methods](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%2309:-FDR-Methods)
+2. [Thresholded vs. Non Thresholded Analysis](https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%2311:-Thresholded-vs.-Non-Thresholded-Analysis)
