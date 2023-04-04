@@ -1,0 +1,39 @@
+# Objective
+**Incentive:**  
+- In class, we were introduced to both the thresholded and non-thresholded methods for gene enrichment analysis. This entry further explores their differences and when to use which one.
+
+**Date Started:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2023-04-03  
+**Data Completed:** &nbsp; 2023-04-03  
+**Estimated Time:** &nbsp;&nbsp; 1 hrs  
+**Actual Time:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 hrs  
+
+--- 
+
+One of the main challenges in genomics and system biology is to interpret the vast amount of biologic and genomic data, and extract meaningful biological insights. Gene enrichment analysis is a widely used method to identify enriched biological pathways and gene sets from large genomic datasets.
+
+There are two main approaches to gene enrichment analysis: thresholded and non-thresholded analysis. 
+
+* Thresholded analysis involves setting a threshold value to define significant genes based on their statistical significance, expression level, or fold change, and then performing the enrichment analysis on this subset of genes. This approach reduces the complexity of the data and can increase the power to detect relevant pathways, but it may also result in a loss of information and miss important biological signals.
+
+* Non-thresholded analysis includes all genes in the enrichment analysis regardless of their statistical significance or expression level. This approach captures a broader picture of the molecular changes and can reveal novel pathways and functions, but it may also introduce noise and false positives.
+
+The choice between thresholded and non-thresholded analysis depends on several factors, including the research question, data quality, and biological context. Thresholded analysis is often preferred when the goal is to identify the most significantly affected pathways or functions. For example, in cancer research, researchers may want to focus on highly dysregulated genes that are likely to drive tumor progression. In this case, thresholding the data can help to prioritize the most relevant genes and pathways. Non-thresholded analysis, on the other hand, may be more appropriate when the goal is to explore the full range of molecular changes and uncover novel biological insights. For example, in a study of developmental biology, researchers may want to examine all genes that are expressed during a specific stage of development, regardless of their level of significance. In this case, non-thresholded analysis can provide a more comprehensive view of the biological processes involved in the developmental program.
+
+It is worth noting that both thresholded and non-thresholded analysis have their advantages and limitations. Thresholding the data can reduce noise and increase the power to detect relevant pathways, but it may also result in a loss of information and miss important biological signals. Non-thresholded analysis can capture a broader picture of the molecular changes and reveal novel pathways and functions, but it may also introduce noise and false positives.
+
+There are several software and tools available to perform thresholded and non-thresholded gene enrichment analyses. Here are some examples:
+
+* Thresholded Analysis: Gene Ontology (GO) analysis is a widely used non-thresholded approach that identifies enriched biological processes, molecular functions, and cellular components. GO analysis assigns functional annotations to genes based on their sequence similarity and provides a hierarchical structure of biological terms. Several tools are available for GO analysis, including DAVID and Enrichr.
+
+* Non-Thresholded Analysis: Gene Set Enrichment Analysis (GSEA) is a popular software for thresholded analysis that identifies enriched pathways or gene sets based on predefined gene sets. GSEA calculates an enrichment score for each pathway or gene set by assessing the distribution of genes within the set relative to the rest of the genome. GSEA can be downloaded from the Broad Institute's website.
+
+* Both Thresholded and Non-Thresholded Analysis: clusterProfiler is an R package that supports both thresholded and non-thresholded analysis. It provides functions for gene set enrichment analysis, pathway analysis, and gene ontology analysis, among others. The package also supports several annotation databases and allows users to customize their analysis by specifying their own gene sets or pathways.
+
+* Combination of Thresholded and Non-Thresholded Analysis: iDEP is a web-based tool that integrates both thresholded and non-thresholded analysis. It provides a user-friendly interface for performing several types of gene enrichment analysis, including pathway analysis, GO analysis, and transcription factor analysis. iDEP also offers several visualization options, such as heatmaps and volcano plots, to aid in data interpretation.
+
+
+In summary, gene enrichment analysis is a powerful tool for interpreting high-throughput genomic data and identifying enriched biological pathways and gene sets. The choice between thresholded and non-thresholded analysis depends on the research question, data quality, and biological context. Researchers should carefully consider the advantages and limitations of each method and select the most appropriate approach to ensure the robustness and reproducibility of their findings.
+
+
+# Reference
+> [1] Reimand, J., Isserlin, R., Voisin, V., Kucera, M., Tannus-Lopes, C., Rostamianfar, A., Wadi, L., Meyer, M., Wong, J., Xu, C., Merico, D., & Bader, G. D. (2019). Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nature Protocols, 14(2), 482–517. https://doi.org/10.1038/s41596-018-0103-9
